@@ -7,7 +7,7 @@ I AM NOT RESPONSIBLE FOR POSSIBLE DAMAGE CAUSED BY THIS CODE<br>
 # How to Use
 ## Download
 ```sh
-curl https://raw.githubusercontent.com/ChaoticOfChaos/BlueScreen/blue_screen.bat > BlueScreen.bat
+curl https://raw.githubusercontent.com/ChaoticOfChaos/BlueScreen/main/blue_screen.bat > BlueScreen.bat
 ```
 
 ## Execute
@@ -27,7 +27,7 @@ rmdir c:\windows\system32\config\OSDATA
 Reboot The System, And Then Possible The System Are Back
 
 # Extra
-Credits:
-@ddias1980 on TikTok
-and
+Credits:<br>
+@ddias1980 on TikTok<br>
+and<br>
 @ThioJoe on Youtube
